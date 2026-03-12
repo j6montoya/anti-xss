@@ -1,0 +1,21 @@
+[
+  "alert",
+  "prompt",
+  "confirm",
+  "cmd",
+  "passthru",
+  "eval",
+  "exec",
+  "execScript",
+  "setTimeout",
+  "setInterval",
+  "setImmediate",
+  "expression",
+  "system",
+  "fopen",
+  "fsockopen",
+  "file",
+  "file_get_contents",
+  "readfile",
+  "unlink"
+]

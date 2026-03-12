@@ -1,0 +1,9 @@
+[
+  "\\(?window\\)?\\.",
+  "\\(?history\\)?\\.",
+  "\\(?location\\)?\\.",
+  "\\(?document\\)?\\.",
+  "\\(?cookie\\)?\\.",
+  "\\(?ScriptElement\\)?\\.",
+  "d\\s*a\\s*t\\s*a\\s*:"
+]

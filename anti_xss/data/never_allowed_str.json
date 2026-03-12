@@ -1,0 +1,16 @@
+{
+  "document.cookie": "",
+  "(document).cookie": "",
+  "document.write": "",
+  "(document).write": "",
+  ".parentNode": "",
+  ".innerHTML": "",
+  ".appendChild": "",
+  "-moz-binding": "",
+  "<?": "&lt;?",
+  "?>": "?&gt;",
+  "<![CDATA[": "&lt;![CDATA[",
+  "<!ENTITY": "&lt;!ENTITY",
+  "<!DOCTYPE": "&lt;!DOCTYPE",
+  "<!ATTLIST": "&lt;!ATTLIST"
+}

@@ -1,0 +1,8 @@
+{
+  "(\\(?:?document\\)?|\\(?:?window\\)?(?:\\.document)?)\\.(?:location|on\\w*)": "__REPLACEMENT__",
+  "([\"'])?data\\s*:\\s*(?!image\\s*\\/\\s*(?!svg.*?))[^\\1]*?base64[^\\1]*?,[^\\1]*?\\1?": "__REPLACEMENT__",
+  "expression\\s*(?:\\(|&\\#40;)": "__REPLACEMENT__",
+  "src\\=(?P<wrapper>['\"|]).*\\.js(?P=wrapper)": "__REPLACEMENT__",
+  "<!--(.*)-->": "&lt;!--$1--&gt;",
+  "<!--": "&lt;!--"
+}
